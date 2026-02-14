@@ -7,6 +7,6 @@ import retrofit2.http.GET;
 import java.util.List;
 
 public interface IRetroExample {
-    @GET("/photos")
+    @GET("v2/list")
     Call<List<Photo>> getPhotos();
 }

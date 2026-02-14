@@ -1,34 +1,48 @@
 package org.jeevitha.rest.models;
 
+import com.google.gson.annotations.SerializedName;
+
 public class Photo{
 
-	private int albumId;
+	@SerializedName("author")
+	private String author;
 
-	private int id;
+	@SerializedName("width")
+	private int width;
 
-	private String title;
+	@SerializedName("download_url")
+	private String downloadUrl;
 
+	@SerializedName("id")
+	private String id;
+
+	@SerializedName("url")
 	private String url;
 
-	private String thumbnailUrl;
+	@SerializedName("height")
+	private int height;
 
-	public int getAlbumId(){
-		return albumId;
+	public String getAuthor(){
+		return author;
 	}
 
-	public int getId(){
+	public int getWidth(){
+		return width;
+	}
+
+	public String getDownloadUrl(){
+		return downloadUrl;
+	}
+
+	public String getId(){
 		return id;
-	}
-
-	public String getTitle(){
-		return title;
 	}
 
 	public String getUrl(){
 		return url;
 	}
 
-	public String getThumbnailUrl(){
-		return thumbnailUrl;
+	public int getHeight(){
+		return height;
 	}
 }
